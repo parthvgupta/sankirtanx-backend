@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+node_modules/
+dist/
+.cache/
+.encore/
+secrets.user.toml
+secrets.test.user.toml
+.DS_Store
+.local/

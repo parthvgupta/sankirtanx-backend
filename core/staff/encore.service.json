@@ -1,0 +1,9 @@
+{
+  "$schema": "https://encore.dev/schemas/service.schema.json",
+  "name": "staff",
+  "lang": "go",
+  "api": {
+    "specs": [{"type": "http", "prefix": "/auth/me", "name": "profile"}],
+    "expose": [{"gateway": "api", "path": "/auth/me"}]
+  }
+}
